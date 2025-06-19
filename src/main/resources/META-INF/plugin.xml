@@ -2,14 +2,12 @@
 <idea-plugin>
     <id>com.github.rapid4ik.colorpickeride</id>
     <name>ColorPickerIDE</name>
+    <version>0.0.1</version>
     <vendor>rapid4ik</vendor>
 
-    <depends>com.intellij.modules.platform</depends>
-
-    <resource-bundle>messages.MyBundle</resource-bundle>
+    <depends>com.intellij.modules.java</depends>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.rapid4ik.colorpickeride.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.rapid4ik.colorpickeride.startup.MyProjectActivity" />
+        <annotator language="JAVA" implementationClass="com.github.rapid4ik.colorpickeride.ClientColorAnnotator"/>
     </extensions>
 </idea-plugin>
