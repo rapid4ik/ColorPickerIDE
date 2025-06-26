@@ -4,6 +4,14 @@
 [![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
 
+## Лицензия
+
+Проект распространяется под **SlDEV Custom License v1.0**.  
+![License Image](https://img.shields.io/badge/License-SlDEV%20v1.0-blue.svg)
+
+- Русская версия: [LICENSE-SlDEV-RU](LICENSE-SlDEV-RU)  
+- Английская версия: [LICENSE-SlDEV-EN](LICENSE-SlDEV-EN)
+  
 ## Template ToDo list
 - [x] Create a new [IntelliJ Platform Plugin Template][template] project.
 - [ ] Get familiar with the [template documentation][template].
