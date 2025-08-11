@@ -4,6 +4,7 @@
     <name>ColorPickerIDE</name>
     <version>0.0.1</version>
     <vendor>rapid4ik</vendor>
+    <description>Gutter color icon + color picker that replaces constructor arguments (RGB/RGBA/int/etc.).</description>
 
     <depends>com.intellij.modules.java</depends>
 
